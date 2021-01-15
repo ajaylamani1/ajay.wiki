@@ -34,8 +34,9 @@ Unordered
 
 
 
-|SI:no||places||day|
-|     ||      ||   |
-|1||Goa||sunday|
-|2||gokak||tuesaday|
-|3||belgum||Thursday|
+|SI:no|places|day|
+|     |      |   |
+|1|Goa|sunday|
+|2|gokak|tuesaday|
+|3|belgum|Thursday|
+
